@@ -273,7 +273,8 @@ h1 {
 #playBtn .menu-icon,
 #howToPlayBtn .menu-icon,
 #leaderboardBtn .menu-icon,
-#restartGameBtn .menu-icon {
+#restartGameBtn .menu-icon,
+#achievementsBtn .menu-icon {
   font-size: 1.3em;
 }
  
